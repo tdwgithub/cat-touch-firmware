@@ -1,5 +1,5 @@
 {
-  "version": "0.9.7",
-  "file": "cat-touch-tab5-0.9.7.bin",
-  "notes": "Share the rig with WSJT-X, fldigi, MacLoggerDX and other programs over Wi-Fi: see Setup, Radio. It is off until you turn it on."
+  "version": "0.9.8",
+  "file": "cat-touch-tab5-0.9.8.bin",
+  "notes": "Works with more USB CAT cables: CP210x chips and standard USB serial ports, as well as FTDI. CH340 is included but not yet tested. The standard Bands 2 screen no longer has the 140cm button."
 }
