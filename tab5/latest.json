@@ -1,5 +1,5 @@
 {
-  "version": "0.9.5",
-  "file": "cat-touch-tab5-0.9.5.bin",
-  "notes": "Standard screens can now be added or replaced from Setup's Update page. The CW screen uses your own call sign and city."
+  "version": "0.9.6",
+  "file": "cat-touch-tab5-0.9.6.bin",
+  "notes": "Larger MHz beside the frequency."
 }
