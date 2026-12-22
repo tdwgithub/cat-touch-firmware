@@ -1,5 +1,5 @@
 {
-  "version": "0.9.4",
-  "file": "cat-touch-tab5-0.9.4.bin",
-  "notes": "Test release: checks that updates from the internet work."
+  "version": "0.9.5",
+  "file": "cat-touch-tab5-0.9.5.bin",
+  "notes": "Standard screens can now be added or replaced from Setup's Update page. The CW screen uses your own call sign and city."
 }
