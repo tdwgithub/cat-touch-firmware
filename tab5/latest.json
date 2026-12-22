@@ -1,5 +1,5 @@
 {
-  "version": "0.9.6",
-  "file": "cat-touch-tab5-0.9.6.bin",
-  "notes": "Larger MHz beside the frequency."
+  "version": "0.9.7",
+  "file": "cat-touch-tab5-0.9.7.bin",
+  "notes": "Share the rig with WSJT-X, fldigi, MacLoggerDX and other programs over Wi-Fi: see Setup, Radio. It is off until you turn it on."
 }
