@@ -1,5 +1,5 @@
 {
-  "version": "0.9.10",
-  "file": "cat-touch-tab5-0.9.10.bin",
-  "notes": "The bar meter now shows the real power while transmitting, and its S-meter marks line up with the segments, up to S9+60."
+  "version": "0.9.11",
+  "file": "cat-touch-tab5-0.9.11.bin",
+  "notes": "A script that never ends is now stopped after 10 seconds, so it can't lock up the other controls. A lit test or rig.on_change function that takes over 2 seconds is turned off until the next restart. The editor's note about sending CW is corrected."
 }
