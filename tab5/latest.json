@@ -1,5 +1,5 @@
 {
-  "version": "0.9.13",
-  "file": "cat-touch-tab5-0.9.13.bin",
-  "notes": "The browser editor has help for the script commands, with a search. It can stay open beside your work: click Script help at the top."
+  "version": "0.9.14",
+  "file": "cat-touch-tab5-0.9.14.bin",
+  "notes": "Optional sounds for touches, knob steps and failures. Turn them up in Setup, Display."
 }
