@@ -1,5 +1,5 @@
 {
-  "version": "0.9.12",
-  "file": "cat-touch-tab5-0.9.12.bin",
-  "notes": "The Setup button is bigger and easier to hit, and the version is easier to read, at the top of Setup and on the Update page."
+  "version": "0.9.13",
+  "file": "cat-touch-tab5-0.9.13.bin",
+  "notes": "The browser editor has help for the script commands, with a search. It can stay open beside your work: click Script help at the top."
 }
