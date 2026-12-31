@@ -1,5 +1,5 @@
 {
-  "version": "0.9.11",
-  "file": "cat-touch-tab5-0.9.11.bin",
-  "notes": "A script that never ends is now stopped after 10 seconds, so it can't lock up the other controls. A lit test or rig.on_change function that takes over 2 seconds is turned off until the next restart. The editor's note about sending CW is corrected."
+  "version": "0.9.12",
+  "file": "cat-touch-tab5-0.9.12.bin",
+  "notes": "The Setup button is bigger and easier to hit, and the version is easier to read, at the top of Setup and on the Update page."
 }
