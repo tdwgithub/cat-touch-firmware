@@ -1,5 +1,5 @@
 {
-  "version": "0.9.9",
-  "file": "cat-touch-tab5-0.9.9.bin",
-  "notes": "Send CW through a DihDah Blue radio unit (needs its v2.0 firmware), with pairing and a saved keyer speed. Choose the rig by maker and model. Adds the Yaesu FTDX10, not yet tried with a real one."
+  "version": "0.9.10",
+  "file": "cat-touch-tab5-0.9.10.bin",
+  "notes": "The bar meter now shows the real power while transmitting, and its S-meter marks line up with the segments, up to S9+60."
 }
