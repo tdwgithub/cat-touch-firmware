@@ -1,5 +1,5 @@
 {
-  "version": "0.9.14",
-  "file": "cat-touch-tab5-0.9.14.bin",
-  "notes": "Optional sounds for touches, knob steps and failures. Turn them up in Setup, Display."
+  "version": "0.9.15",
+  "file": "cat-touch-tab5-0.9.15.bin",
+  "notes": "Tap the frequency to type a new one. Recent frequencies are one tap away."
 }
