@@ -1,5 +1,5 @@
 {
-  "version": "0.9.16",
-  "file": "cat-touch-tab5-0.9.16.bin",
-  "notes": "Work split from the keypad: type 5 and tap Split up. The transmit frequency is shown below the receive frequency, in larger text. New script commands: rig.set_split_freq() and ui.beep()."
+  "version": "0.9.17",
+  "file": "cat-touch-tab5-0.9.17.bin",
+  "notes": "The browser's visual editor has a new button action, Split up or down, for working stations that listen up 5, or any other distance."
 }
