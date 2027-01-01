@@ -1,5 +1,5 @@
 {
-  "version": "0.9.15",
-  "file": "cat-touch-tab5-0.9.15.bin",
-  "notes": "Tap the frequency to type a new one. Recent frequencies are one tap away."
+  "version": "0.9.16",
+  "file": "cat-touch-tab5-0.9.16.bin",
+  "notes": "Work split from the keypad: type 5 and tap Split up. The transmit frequency is shown below the receive frequency, in larger text. New script commands: rig.set_split_freq() and ui.beep()."
 }
